@@ -1,11 +1,11 @@
 //            T = text
 console.log("JS Imported Correctly");
 
-// var B_test = document.getElementById('test')
-// B_test.addEventListener('click', (event) =>{
-//   console.log("test Started");
-//   window.open("https://google.com")
-// })
+var B_test = document.getElementById('test')
+B_test.addEventListener('click', (event) =>{
+  console.log("test Started");
+  window.open("https://catmaster258.kesug.com/")
+})
 
 // sidebar
 const toggleBtn = document.getElementById('sidebarToggle');
@@ -237,7 +237,7 @@ AppendInfo("t_2-4SS","sudoedit","lets a authorized used to edit a protected file
 AppendInfo("t_3-1C","Term/Concept","Description");
 AppendInfo("t_3-1C","<g>chmod</g> {<r>absolute</r>} {<r>filename</r>}","changes perms of a file/dir in number format<br>read=4 write=2 execute=1, any combination of the numbers will apply thoes perms<br>the first number is the owner of the file, second is the group that owns it, than others, 777 giveseveryone perms");
 AppendInfo("t_3-1C","<g>chmod</g> u={<r>access</r>}, g={<r>access</r>}<br>o={<r>access</r>} {<r>filename</r>}","Long version of chmod, u=owner/user g=group o=other<br>to perms are set with rwx, so g=r-x Will give that group read and execute perms");
-AppendInfo("t_3-1C","umask","<r>COME BACK TO<br>NEED MORE INFO</r><br>Changes all new files?  <br><pu>-S</pu> Displays its effect in Symbolic form ");
+AppendInfo("t_3-1C","umask","Changes the default permissions on all newly created files  <br><pu>-S</pu> Displays its effect in Symbolic form ");
 AppendInfo("t_3-1C","chown {<r>newuser</r>}:{<r>newgroup</r>}<br>{<r>filename</r>}","Changes who, user/group owns a file/dir");
 AppendInfo("t_3-1C","chgrp {<r>groupname</r>} {<r>filename</r>}","Change Group, it specificly changes what group owns a file/dir");
 AppendInfo("t_3-1C","lsattr {<r>filename</r>}","Displays FileSystemAttribute");

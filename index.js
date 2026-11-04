@@ -285,8 +285,124 @@ AppendInfo('t_4-1_TERMS',"inode","A fileSystem node that stores info about a fil
 AppendInfo('t_4-1_TERMS',"hard link","another filename that refures to the same inode<br>if original is removed the file still has its contents");
 AppendInfo('t_4-1_TERMS',"symbolic link","Shortcut<br>A separate file that points to another file or Dir<br>Link can stop working if orignal is removed ");
 
+// 4-2 Study Sheet
+AppendInfo('t_4-2SS',"Command","Description");
+AppendInfo('t_4-2SS',"pwd","Prints Working Directory");
+AppendInfo('t_4-2SS',"tree","Displays Files/Dir in a tree like format <br><pu>-a</pu> Includes hidden files/Dir <br><pu>-d</pu> Displays only Directories <br><pu>-s</pu> Includes file size <br><pu>-D</pu> Includes modification dates");
+AppendInfo('t_4-2SS',"ls -d */","Lists only Directories");
+AppendInfo('t_4-2SS',"mkdir","Make a new Directory");
+AppendInfo('t_4-2SS',"cp","Copies a file to another location");
+AppendInfo('t_4-2SS',"mv","Moves a file, Or renames it");
+AppendInfo('t_4-2SS',"rmdir","Removes an empty Directory");
+AppendInfo('t_4-2SS',"rm","Removes a file");
+AppendInfo('t_4-2SS',"rm -r",", Recursive, Removes a Directory and Everything inside it");
+AppendInfo('t_4-2SS',"less","Can scroll through the contents of a file");
+AppendInfo('t_4-2SS',"head","Lists the first 10 lines of a file <br><pu>-n</pu> {number} prints first specified ammount of a file ");
+AppendInfo('t_4-2SS',"tail","Lists the last 10 lines of a file <br><pu>-n</pu> {number} prints last specfied ammount");
+AppendInfo('t_4-2SS',"grep","Shows every line with specified contents <br><pu>-i</pu> Ignores upercase/lowercase diference");
+AppendInfo('t_4-2SS',"{command} | {second command}","Pipe | Take the output of the first command and putit into the second command");
+AppendInfo('t_4-2SS',"{command} &","Run the command in the background");
+AppendInfo('t_4-2SS',"{command} ;","Run commands in sequence, in order");
+AppendInfo('t_4-2SS',"{command} && {second command}","Only runs second command if first succeeds ");
+AppendInfo('t_4-2SS',"{command} || {second command}","Only runs second command if first fails");
+AppendInfo('t_4-2SS',"{command} | tee {output-file}","run a command and send the output to a file, AND the screen <br><pu>-a</pu> appends the contents to the end of the file");
+
+// 4-2 Terms
+AppendInfo('t_4-2_TERMS',"Term/Concept","Description");
+AppendInfo('t_4-2_TERMS',"Standerd Input","info that a command reads, often from the keyboard, a file, or a pipe ");
+AppendInfo('t_4-2_TERMS',"Standerd Output","A commands normal result, usually appears in the terminal");
+AppendInfo('t_4-2_TERMS',"Standerd Error","Carries error messages, usually appears in the terminal");
+AppendInfo('t_4-2_TERMS',"Redirection",'carries where a command reads input or sends output <br><pu><</pu> readsinput from a file <br><pu>></pu> Wries output to a file, replacing its contents <br><pu>>></pu> Appends contents to the end of a file <br><pu>2></pu> Writes errors to a file replacing its contents <br><pu>2>></pu> Appends errors to the end of a file');
 
 
+    // 5 is MISSING
+
+
+// 6-1 Study Sheet
+AppendInfo('t_6-1SS',"Command","Description");
+AppendInfo('t_6-1SS',"dpkg","A low level for ubuntu debian package <br><pu>-i</pu> {package-name} installs package file <br><pu>-r</pu> {package-name} removes a package but keeps system config <br><pu>-l</pu> lists package records/status, indicates installed <br><pu>-s</pu> {package-name} displays pacoage status & details");
+AppendInfo('t_6-1SS',"apt {subcommand} {package-name}","Manages packages using repositories and dependencies <br><pu>-y</pu> Automaticly accepts prompts");
+AppendInfo('t_6-1SS',"apt install","Installs ot upgrades specified package and required dependicies");
+AppendInfo('t_6-1SS',"apt remove","Removes package while normally keeping is system config files");
+AppendInfo('t_6-1SS',"apt show","Displays package info");
+AppendInfo('t_6-1SS',"apt list <pu>--installed</pu>","Displays installed packages and their version");
+AppendInfo('t_6-1SS',"apt update","Refreshes package index from configured files, does not upgrade software");
+AppendInfo('t_6-1SS',"apt upgrade","installs available updates for all packes on system ");
+AppendInfo('t_6-1SS',"apt autoremove","Removes autmoaticly installed dependicies that are no loger needed");
+AppendInfo('t_6-1SS',"apt clean","deleats cached packages downloads without unistalling programs");
+AppendInfo('t_6-1SS',"update-alternatives","Manages regestured programs choices and defaults");
+
+// 6-1 Terms
+AppendInfo('t_6-1_TERMS',"Term/Concept","Description");
+AppendInfo('t_6-1_TERMS',"Distribution Families","Red hat Debian are two major Linux Distribution families. They use different package formats and management tools");
+AppendInfo('t_6-1_TERMS',"Package Manager","Software for instaling, upgrading, tracking & removing packages <br> Low-level:  works directly with packages, doesnt retrieve missing dependicies <br>Uses repositories and resolves dependicies, APT DNF YUM");
+AppendInfo('t_6-1_TERMS',"Software Package","A bundle of program files and info version & dependicy requirmens");
+AppendInfo('t_6-1_TERMS',"Repository","a source of software packages and info");
+AppendInfo('t_6-1_TERMS',"Dependency","Another package or library that a software needs to function");
+
+
+// 6-2 Study Sheet
+AppendInfo('t_6-2SS',"Command","Description");
+AppendInfo('t_6-2SS',"apt search","Searches package name and description,<br>Known as apt");
+AppendInfo('t_6-2SS',"w3m","Opens website in text base terminal");
+AppendInfo('t_6-2SS',"curl","Fetches contents of a URL <br><pu>--progress-bar</pu> Displays progress bar <br><pu>-o</pu> {filename} Saves output to a file <br><pu>--verbose</pu> displays connection and   <br><pu>-I</pu> Requests to retrieve headers without response body");
+AppendInfo('t_6-2SS',"docker run {option} ubuntu bash","Creates/runs an ubuntu container run bash <br><pu>-it</pu> provides interactive terminal <br><pu>--rm</pu> removes container when exits");
+AppendInfo('t_6-2SS',"snap","mangaes snap packages <br>snap run {app-command}: runs snap application  <br> sudo snap install {package}: installs snap <br>sudo snap remove {package}: Removes snap");
+AppendInfo('t_6-2SS',"snap list","Lists snap packages");
+
+// 6-2 Terms
+AppendInfo('t_6-2_TERMS',"Term/Concept","Description");
+AppendInfo('t_6-2_TERMS',"Local Repository","Package on computer");
+AppendInfo('t_6-2_TERMS',"Internal/Central Repository","Package Source hosted and saved within an organization");
+AppendInfo('t_6-2_TERMS',"Vendor/Internet Repository","online package source maintained by a distrobution, software, vendor");
+
+
+  //  7 is MISSING
+
+// 8-1 Study Sheet
+AppendInfo('t_8-1SS',"Command","Description");
+AppendInfo('t_8-1SS',"lscpu","list cpu<br>Lists CPU architecture and config, including cores and threds   ");
+AppendInfo('t_8-1SS',"sudo hwinfo"," Hardware info <br>Displays detailed info about detected software <br><pu>--short</pu>nsunnary output <pu>--cpu</pu> Proccors <pu>--netcard</pu> network adaptors <pu>--storage-ctrl</pu> Storage controllers <pu>--block</pu> Block devices, disks, partitions, etc <pu>--usb</pu> USB devices");
+AppendInfo('t_8-1SS',"lspci","list pci devices, such as graphics & network adaptors <br><pu>-tv</pu> Displays device hierarchy as a tree with additional detail");
+AppendInfo('t_8-1SS',"lsusb","list USB devices <br><pu>tv</pu> Displays the device hierarchy as a tree with additional detail");
+AppendInfo('t_8-1SS',"sudo lshw","list hardware<br>Displays detailed hardware inventory <br><pu>-short</pu> Compact summary");
+AppendInfo('t_8-1SS',"udevadm monitor","displays device events as they occur");
+AppendInfo('t_8-1SS',"lscpu","Summary of cpu architecture and config <br><pu>-e</pu> Exended table");
+AppendInfo('t_8-1SS',"lsmem","Lists memory ranges, sizes, and online/offline status");
+AppendInfo('t_8-1SS',"free","Summerise ram and swap usage <br><pu>-h</pu> Human readable formats");
+AppendInfo('t_8-1SS',"vmstat","Report memory swap usage proccess disk i/o and cpu activity");
+AppendInfo('t_8-1SS',"watch","repeats command every default 2 seconds");
+
+// 8-1 Terms
+AppendInfo('t_8-1_TERMS',"Term/Concept","Description");
+AppendInfo('t_8-1_TERMS',"Architecture","The processor instruction-set design that effects which Operating systems and software can run");
+AppendInfo('t_8-1_TERMS',"/dev","Directory containing special device files and linkes used to access hardware and virtual devices");
+AppendInfo('t_8-1_TERMS',"/proc","Virtual filesystem providing information about the running kernel, system resources and processes");
+
+// 8-2 Study Sheet
+AppendInfo('t_8-2SS',"Command","Description");
+AppendInfo('t_8-2SS',"pgrep","find proccess id, maching proccess name pattern <br><pu>-l</pu> Proccess name / displays");
+AppendInfo('t_8-2SS',"pidof","displays the procces ID of a named program");
+AppendInfo('t_8-2SS',"ps"," proccesses <br><pu>-e</pu>All proccess <br><pu>aux</pu> Details for all users");
+AppendInfo('t_8-2SS',"top","running oriccess and resource usage");
+AppendInfo('t_8-2SS',"htop","interactive version of top");
+AppendInfo('t_8-2SS',"atop","interactive version of top");
+AppendInfo('t_8-2SS',"lsof","Lists open files and proccess using them <br><pu>-u</pu> {user} Opened by user");
+AppendInfo('t_8-2SS',"system-analyze blame","How long it took for startup files to load durring boot");
+AppendInfo('t_8-2SS'," sar {delay} {count}","CPU activity at specified interval and ammount of times");
+AppendInfo('t_8-2SS',"uptime","How long the system has been running,login session and load average");
+AppendInfo('t_8-2SS',"mpstat {delay} {count}","reporting CPU usage at the interval and ammount");
+AppendInfo('t_8-2SS',"pidstat","Resources usage for indivisual proccess at interval and ammount");
+AppendInfo('t_8-2SS',"kill","sends signal to a proccess by its Pid <br>-15 Asks it to end and clean up proccess <br>-9 Forces it to end, doesnt clean up stuff");
+AppendInfo('t_8-2SS',"killall","requests terminate to proccess ");
+AppendInfo('t_8-2SS',"pkill","send kill to all who have pattern<br>Kill a firefox it kills everyones firefox");
+
+// 8-2 Terms
+AppendInfo('t_8-2_TERMS',"Term/Concept","Description");
+AppendInfo('t_8-2_TERMS',"Virtual Filesystem","Presents information through files and Directories without storing it as ordinary disk files such as /proc");
+AppendInfo('t_8-2_TERMS',"Signal","A notification sent to a process to request action, such as stopping or termination");
+AppendInfo('t_8-2_TERMS',"Nice","Starts a command with a ajusted CPU scheduleing preference, 0 is the deafault, negitive numbers get a higher preference, positive numbers get lower preference  ");
+AppendInfo('t_8-2_TERMS',"Renice","Changes the CPU scheduling preference of an already running process");
 
 
 

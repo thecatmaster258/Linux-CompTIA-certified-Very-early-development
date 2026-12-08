@@ -406,3 +406,234 @@ AppendInfo('t_8-2_TERMS',"Renice","Changes the CPU scheduling preference of an a
 
 
 
+// 8-3 Study Sheet
+AppendInfo('t_8-3SS',"Command","Description");
+AppendInfo('t_8-3SS',"uname","Displays Kernal name <br><p>-r</p> Displays running kernal release <br><p>-a</p> All available name options");
+AppendInfo('t_8-3SS',"sysctl","Change runtime kernal settings <br><p>-a</p> lists everything set");
+AppendInfo('t_8-3SS',"lsmod","Lists all loaded current Modules");
+AppendInfo('t_8-3SS',"modinfo {Module}","Display info about a module including its description & Dependicies");
+AppendInfo('t_8-3SS',"sudo depmod","Updates the kernal modules dependicy database");
+AppendInfo('t_8-3SS',"sudo dmesg","Displays kernal messages including hardware detection and driver errors");
+
+// 8-3 Terms
+AppendInfo('t_8-3_TERMS',"Term/Concept","Description");
+AppendInfo('t_8-3_TERMS',"Kernal level","Operation System Core");
+AppendInfo('t_8-3_TERMS',"Kernal space","Protected space where kernal load modules");
+AppendInfo('t_8-3_TERMS',"User space","The enviroment where applications and most utilities run");
+AppendInfo('t_8-3_TERMS',"System call","A controled way for a program to requesr a service from the kernal");
+AppendInfo('t_8-3_TERMS',"Device driver"," Software that allows a OS to communicate with a device");
+AppendInfo('t_8-3_TERMS',"/proc/sys","A virtual Directory providing access to live kernal settings");
+AppendInfo('t_8-3_TERMS',"Kernal modules","Componets that can be loaded into the kernal to add features or device support");
+
+
+
+
+// 9-1 Study Sheet
+AppendInfo('t_9-1SS',"Command","Description");
+AppendInfo('t_9-1SS',"Start","One time, start now");
+AppendInfo('t_9-1SS',"stop","One time, end now");
+AppendInfo('t_9-1SS',"restart","stops and restarts the service");
+AppendInfo('t_9-1SS',"reload","Re reads the config file withot restarting");
+AppendInfo('t_9-1SS',"enable","Enables automatic startup on boot");
+AppendInfo('t_9-1SS',"disable","Disables automatic startup on boot");
+AppendInfo('t_9-1SS',"status","Service current state");
+AppendInfo('t_9-1SS',"mask","Blocks automatic/Manual startup");
+AppendInfo('t_9-1SS',"unmask","Undoes mask");
+
+
+
+
+// 9-1 Terms
+AppendInfo('t_9-1_TERMS',"Term/Concept","Description");
+AppendInfo('t_9-1_TERMS',"/lib/system/system","Can be overridden by configuration files in <br>/etc/systemd/system");
+AppendInfo('t_9-1_TERMS',"Daemon","Backgrond proccess/system service tasks");
+AppendInfo('t_9-1_TERMS',"Service","User facing or system functions");
+AppendInfo('t_9-1_TERMS',"init Daemon","Manages startup and shtdown, always runs");
+AppendInfo('t_9-1_TERMS',"systemd","init daemon for most linux distros, first to start and last to end PID 1");
+AppendInfo('t_9-1_TERMS',"unit file","Defines how to manage each unit");
+AppendInfo('t_9-1_TERMS',".service","Defines how to start and manage services, including background daemon and one time tasks");
+AppendInfo('t_9-1_TERMS',".timer","Controls time base tasks");
+AppendInfo('t_9-1_TERMS',".mount","Defines filesystem mount points");
+AppendInfo('t_9-1_TERMS',".target","Groups related units to control system state");
+
+
+// 9-2 Study Sheet
+AppendInfo('t_9-2SS',"Command","Description");
+AppendInfo('t_9-2SS',"crontab {options}","Manages user scheduled repeated tasks <br><pu>-e</pu> Edit cron file <br><pu>-l</pu> Lists cron entries/file");
+AppendInfo('t_9-2SS',"at {time}","Run a task once at a specified time <br><pu>-l</pu> List all jobs");
+// 9-2 Terms
+AppendInfo('t_9-2_TERMS',"Term/Concept","Description");
+AppendInfo('t_9-2_TERMS',"hwclock {options}","sets/displays hardware clock");
+AppendInfo('t_9-2_TERMS',"NTP (Network time protocol)","synchronizes clock across a network");
+AppendInfo('t_9-2_TERMS',"Chrony","Another way to sync Clock, Using NTP internet connections");
+AppendInfo('t_9-2_TERMS',"PTP (Precision Time Protocol)","Percision time sync, High power");
+AppendInfo('t_9-2_TERMS',"anacron","Runs runs tasks on a system that may not be on 24/7. <br>Makes up for lost time. if tiem missed, do the task now");
+AppendInfo('t_9-2_TERMS',"Dont throw out paper","Will come back, Maby");
+
+
+// 9-3 Study Sheet
+AppendInfo('t_9-3SS',"Command","Description");
+AppendInfo('t_9-3SS',"date {options} {+format}","%A Weekday ex Monday<br>%B Month Name ex November<br>%F Y/M/D format<br>%H 24Hour Clock<br>%I 12Hour clock<br>%p AM/PM<br>%j Day of year ex 365<br>%S Seconds<br>%V international week day ol-53<br>%x Date in current format<br>%Y Year ex 2026<br>-s {date}");
+AppendInfo('t_9-3SS',"timedatectl {options} subcommand {arguments}","Changes/Manages system time zone settings<br>Status  Showsd timezone and sycnc status<br>list-timezonnes  Lists avalible time zones, Doesnt include every existing one<br>set-timezone changes system timezone<br>set-time manually set clock");
+AppendInfo('t_9-3SS',"localectl","status shows current local and keybord settings<br>list-locales lists avalible locals<br>localectl set-locale {locale} sets default locale<br>list-keymaps lists avalible text-console keybord layouts<br>set-keymap {keymap} change the text consoles keybord layout");
+
+// 9-3 Terms
+AppendInfo('t_9-3_TERMS',"Term/Concept","Description");
+AppendInfo('t_9-3_TERMS',"Localization","Adapting a system of users in a particular region or using a particular language, settings for language, formatting timezones and keybord layout");
+
+// 10-1 Study Sheet
+
+// 10-1 Terms (front + back)
+AppendInfo('t_10-1_TERMS',"Term/Concept","Description");
+AppendInfo('t_10-1_TERMS',"Protocol","A shared set of rules devices use to communicate");
+AppendInfo('t_10-1_TERMS',"TCP/IP","The family of protocols used to communicate on local networks and the internet");
+AppendInfo('t_10-1_TERMS',"Application layer","Defines how applications exchange info, such as web pages & email");
+AppendInfo('t_10-1_TERMS',"Transport layer","Carries data between applications using protocols such as TCP and UDP");
+AppendInfo('t_10-1_TERMS',"Internet layer","Uses IP addresses to route packets between networks");
+AppendInfo('t_10-1_TERMS',"Network access layer","Moves data over local connections, such as Ethernet or wifi");
+AppendInfo('t_10-1_TERMS',"TCP","Delivers data reliably and in order");
+AppendInfo('t_10-1_TERMS',"UDP","Sends data without built in guarantees of delivery or order");
+AppendInfo('t_10-1_TERMS',"Packet","A unit of data sent across a network");
+AppendInfo('t_10-1_TERMS',"Network node","A device that participates in a network, such as computer, printer, router");
+AppendInfo('t_10-1_TERMS',"Network interface / NIC","An interface connects a device to a network, a NIC is a hardware that provides a connection");
+AppendInfo('t_10-1_TERMS',"MAC address","An address used to identify a network interface on local link");
+AppendInfo('t_10-1_TERMS',"IP address","A logical address assigned to an interface for communication on a IP network");
+AppendInfo('t_10-1_TERMS',"Hostname","A human readable name for a device such as server-a");
+AppendInfo('t_10-1_TERMS',"Switch","Connects devices on a local network and forwards traffic using MAC addresses");
+AppendInfo('t_10-1_TERMS',"Router","Connects different IP networks and forwards packets using destination IP address");
+AppendInfo('t_10-1_TERMS',"Network media","Ways signals travel between devices, such as copper cable, optic cable, or radio waves");
+AppendInfo('t_10-1_TERMS',"IPv4","Uses 32-bit addresses written as 4 numbers separated by dots such as 192.168.1.25");
+AppendInfo('t_10-1_TERMS',"Octet","Uses an 8 bit part of an IPv4 address written as numbers from 0-255");
+AppendInfo('t_10-1_TERMS',"Network portion","The part of an IP address that identifies its subnet");
+AppendInfo('t_10-1_TERMS',"Host portion","The part of an IP address that ID an interface in its subnet");
+AppendInfo('t_10-1_TERMS',"Subnet mask","Shows bits of an IPv4 address belong to the network and which belong to the host");
+AppendInfo('t_10-1_TERMS',"Prefix length","The number of network bits in an IP address<br>255.0.0.0 (/8) first octet is the network portion<br>255.255.0.0 (/16) first 2 octets are the network portion<br>255.255.255.0 (/24) first 3 octets are the network portion");
+AppendInfo('t_10-1_TERMS',"Subnet / subnetting","A subnet is a smaller IP network, subnetting is the process of dividing a larger network into smaller ones");
+AppendInfo('t_10-1_TERMS',"IPv6","Uses 128 bit addresses written in Hex");
+AppendInfo('t_10-1_TERMS',"IPsec","A set of protocols that can protect IP traffic when configured");
+AppendInfo('t_10-1_TERMS',"DNS (Domain Name System)","Looks up info about names, such as their IP address for a host name. Name-resolution is the process of looking up info associated with a name");
+AppendInfo('t_10-1_TERMS',"DHCP (Dynamic Host Configuration Protocol)","Auto supplies network settings such as an IP address, default gateway, and DNS server address");
+AppendInfo('t_10-1_TERMS',"Default gateway","The router a device uses to reach a destination outside its local network");
+AppendInfo('t_10-1_TERMS',"Static configuration","A network setting entered manually");
+AppendInfo('t_10-1_TERMS',"Dynamic configuration","Network settings assigned auto, typically DHCP");
+AppendInfo('t_10-1_TERMS',"DHCP pool","A range of addresses a DHCP server can assign");
+AppendInfo('t_10-1_TERMS',"DHCP lease","A temp address assignment that a device can usually renew");
+AppendInfo('t_10-1_TERMS',"DHCP reservation","A DHCP setting that assigns a predictable address for a specific device");
+AppendInfo('t_10-1_TERMS',"Port number","A number TCP or UDP uses to direct traffic to the appropriate application or service");
+
+// 10-2 Study Sheet (Commands)
+AppendInfo('t_10-2SS',"Command","Description");
+AppendInfo('t_10-2SS',"hostname","");
+AppendInfo('t_10-2SS',"ip","Displays or manages network settings<br>addr Shows IP address<br>link Shows network interface and their status<br>route show Display routing table");
+AppendInfo('t_10-2SS',"route","Another way to display the routing table");
+AppendInfo('t_10-2SS',"nmcli","Manages NetworkManager from the command line<br>general status Shows NetworkManager general status<br>connection show List saved connection profiles<br>device status Shows network devices and their connection status");
+AppendInfo('t_10-2SS',"nmtui","Opens NetworkManager's text based menu");
+AppendInfo('t_10-2SS',"hostnamectl","Shows host name & sys info");
+AppendInfo('t_10-2SS',"arp","Shows known local IPv4-to-MAC address mappings");
+AppendInfo('t_10-2SS',"ethtool {options} {interface}","Shows info about a network interface<br>-s {interface} Shows interface statistics including error counts<br>-i {interface} Shows the interface's driver info");
+
+// 10-2 Terms (back page)
+AppendInfo('t_10-2_TERMS',"Term/Concept","Description");
+AppendInfo('t_10-2_TERMS',"routing table","Directions a computer uses to send traffic to networks");
+AppendInfo('t_10-2_TERMS',"default gateway","Router used to reach destinations outside the local net");
+AppendInfo('t_10-2_TERMS',"packet loss","Packets that fail to reach their destination");
+AppendInfo('t_10-2_TERMS',"collision","Transmissions interfering");
+AppendInfo('t_10-2_TERMS',"bandwidth","A connection's capacity to carry data");
+AppendInfo('t_10-2_TERMS',"throughput","The amount actually transferred");
+AppendInfo('t_10-2_TERMS',"latency","Time it takes data to travel across a network");
+AppendInfo('t_10-2_TERMS',"jitter","Variation in network delay over time");
+AppendInfo('t_10-2_TERMS',"arp (address resolution protocol)","Finds MAC addresses for local IPv4 addr");
+AppendInfo('t_10-2_TERMS',"neighbor table","Recently learned IP to MAC address mapping");
+AppendInfo('t_10-2_TERMS',"full-duplex","Sending and receiving at the same time");
+AppendInfo('t_10-2_TERMS',"half-duplex","Sending or receiving but not both at same time");
+AppendInfo('t_10-2_TERMS',"/etc/hosts","Local file that maps hostnames to IP addresses");
+
+// 10-3 Study Sheet
+
+// 10-3 Terms
+AppendInfo('t_10-3_TERMS',"Term/Concept","Description");
+AppendInfo('t_10-3_TERMS',"Remote administration","Managing a computer from another location");
+AppendInfo('t_10-3_TERMS',"SSH (Secure Shell)","Encrypted connection for accessing a remote sys");
+AppendInfo('t_10-3_TERMS',"SSH client","A computer or program that starts a SSH connection");
+AppendInfo('t_10-3_TERMS',"SSH Server","Service that accepts SSH connections");
+AppendInfo('t_10-3_TERMS',"Authentication","Proves you are who you are");
+AppendInfo('t_10-3_TERMS',"/etc/ssh/ssh_config","Sys wide SSH client settings");
+AppendInfo('t_10-3_TERMS',"AllowUsers/AllowGroups","Limit SSH access to people/groups");
+AppendInfo('t_10-3_TERMS',"DenyUsers/DenyGroups","Block people from SSH access");
+AppendInfo('t_10-3_TERMS',"Key pair","Related public and private keys for authentication");
+AppendInfo('t_10-3_TERMS',"Public key","Key shared with SSH server");
+AppendInfo('t_10-3_TERMS',"Private key","Secret key kept on users computer");
+AppendInfo('t_10-3_TERMS',"SSH tunnel","Carries other traffic through an encrypted SSH connection");
+AppendInfo('t_10-3_TERMS',"Local forwarding","Listens on your computer and forwards to a specific service");
+AppendInfo('t_10-3_TERMS',"Remote forwarding","Listens on the SSH server and forwards back towards your computer");
+
+// 13-1 Terms
+AppendInfo('t_13-1_TERMS',"Term/Concept","Description");
+AppendInfo('t_13-1_TERMS',"Script","A plain text file containing instructions an interpreter can run");
+AppendInfo('t_13-1_TERMS',"Interpreter","A program that reads and runs scripts. Bash interprets Bash scripts");
+AppendInfo('t_13-1_TERMS',"Syntax","The rules for writing commands");
+AppendInfo('t_13-1_TERMS',"Plain-text editor","A tool that edits text without adding document formatting. Ex nano, vim");
+AppendInfo('t_13-1_TERMS',"Syntax highlighting","Editor coloring that helps distinguish parts of code, such as commands/comments");
+AppendInfo('t_13-1_TERMS',"Built-in command","A command provided by the shell itself, such as cd");
+AppendInfo('t_13-1_TERMS',"External command","A separate executable that the shell runs, such as ls");
+AppendInfo('t_13-1_TERMS',"System call","A request from a program to the Linux kernel for an operation (opening a file)");
+AppendInfo('t_13-1_TERMS',"Conditional","An instruction that decides whether to run commands based on a condition");
+AppendInfo('t_13-1_TERMS',"Loop","An instruction that repeats a command");
+AppendInfo('t_13-1_TERMS',".sh extension","Optional, tells others its executable, or should be");
+AppendInfo('t_13-1_TERMS',"Shebang","The first line of a script, selects an interpreter<br>#!/bin/bash");
+AppendInfo('t_13-1_TERMS',"Comment","A note for readers that Bash ignores");
+AppendInfo('t_13-1_TERMS',"PATH","An environment var listing the Dir Bash searches for external commands by name");
+AppendInfo('t_13-1_TERMS',"Relative path","Current path");
+AppendInfo('t_13-1_TERMS',"Current shell","The shell session where you enter commands to see the prompt");
+AppendInfo('t_13-1_TERMS',"Executing a script","Running a command separately from the current shell. Changes to shell var or the working Dir do not carry back");
+AppendInfo('t_13-1_TERMS',"Sourcing a script","Running a file's instructions in the current shell, where settings and Dir changes can stay in effect");
+
+// 13-2 Terms (13-2a)
+AppendInfo('t_13-2_TERMS',"Term/Concept","Description");
+AppendInfo('t_13-2_TERMS',"Interactive script","Read displays a prompt the user can answer to");
+AppendInfo('t_13-2_TERMS',"Variable","A word that holds a value");
+AppendInfo('t_13-2_TERMS',"Process replacement","exec execute<br>Replaces shell with command so nothing exists outside when exited");
+AppendInfo('t_13-2_TERMS',"String literal","Text written directly in the script \"Hello world\"");
+AppendInfo('t_13-2_TERMS',"Variable expansion","Sends var with its value $name = Thecatmaster258");
+AppendInfo('t_13-2_TERMS',"Double quotes (\" \")","Keep together as 1 argument allowing var \"Hello Mike $name\"");
+AppendInfo('t_13-2_TERMS',"Single quotes (' ')","Prints var literally, var as its name not its value<br>'$name' prints $name");
+AppendInfo('t_13-2_TERMS',"Escape character (\\)","Can remove special char \"\\$name\" prints $name");
+AppendInfo('t_13-2_TERMS',"Indexed array","Var that holds many values");
+AppendInfo('t_13-2_TERMS',"Index","Position in an array ex ${name[0]} prints Mike<br>name=(Mike Lee Brad) colors=(blue green)");
+AppendInfo('t_13-2_TERMS',"Compound assignment","Assigns multiple array elements at once using ()");
+AppendInfo('t_13-2_TERMS',"Function","A block of code that can be repeated/called");
+AppendInfo('t_13-2_TERMS',"Positional parameters","A var called into a function $1 $2 $3");
+AppendInfo('t_13-2_TERMS',"Exit status","Reports 0 if successful 1 when failed");
+AppendInfo('t_13-2_TERMS',"$?","Holds most recent commands exit status<br>echo \"$?\"");
+
+// 13-3 Study Sheet
+
+// 13-3 Terms
+AppendInfo('t_13-3_TERMS',"Term/Concept","Description");
+AppendInfo('t_13-3_TERMS',"Control flow","The order in which Bash runs the instructions");
+AppendInfo('t_13-3_TERMS',"Conditional","A statement that uses test in which commands to run");
+AppendInfo('t_13-3_TERMS',"if","Runs if statement is correct");
+AppendInfo('t_13-3_TERMS',"if...else","Runs if, if not then else");
+AppendInfo('t_13-3_TERMS',"elif","If not then if that<br>else if");
+AppendInfo('t_13-3_TERMS',"case","Matches value against several patterns");
+AppendInfo('t_13-3_TERMS',"Loop","Repeats lines of code");
+AppendInfo('t_13-3_TERMS',"Iteration","One trip through a loop");
+AppendInfo('t_13-3_TERMS',"while loop","Repeats while statement is true");
+AppendInfo('t_13-3_TERMS',"until loop","Repeats while test fails");
+AppendInfo('t_13-3_TERMS',"Infinite loop","Repeats infinitely");
+AppendInfo('t_13-3_TERMS',"for loop","Runs for each item in a list");
+AppendInfo('t_13-3_TERMS',"Operator and operand","An operator specifies an action<br>operand is the value it acts on");
+AppendInfo('t_13-3_TERMS',"Arithmetic expansion","Calculates a value with $(( ... )) for example result=$((left + right))");
+
+// 13-3 Back Page (Operators)
+AppendInfo('t_13-3SS',"Operator","Meaning");
+AppendInfo('t_13-3SS',"+, -, *, /","Addition, subtraction, multiplication, and division. Use them inside $(( ... )) to calculate a value.");
+AppendInfo('t_13-3SS',"&&","AND: Both tests must succeed. Bash skips the second test if the first fails.");
+AppendInfo('t_13-3SS',"||","OR: At least one test must succeed. Bash skips the second test if the first succeeds.");
+AppendInfo('t_13-3SS',"!","NOT: Reverses the result of a test. Example: ! [ \"$left\" -eq \"$right\" ].");
+AppendInfo('t_13-3SS',"-eq","Equal to");
+AppendInfo('t_13-3SS',"-ne","Not equal to");
+AppendInfo('t_13-3SS',"-gt","Greater than");
+AppendInfo('t_13-3SS',"-ge","Greater than or equal to");
+AppendInfo('t_13-3SS',"-lt","Less than");
+AppendInfo('t_13-3SS',"-le","Less than or equal to");
